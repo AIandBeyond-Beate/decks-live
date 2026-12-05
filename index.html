@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI &amp; Beyond · Decks und Werkzeuge</title>
+<style>
+  :root {
+    --bg:#050D1C; --surf:#0f1834; --line:#26305a;
+    --fg:#eef0fa; --mut:#a3a8c8;
+    --acc:#E14BE8; --acc-deep:#A706AD; --lila:#D6B8F0;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; min-height:100%; }
+  body {
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(167,6,173,.35), transparent 60%),
+      radial-gradient(700px 400px at -10% 110%, rgba(155,108,240,.18), transparent 60%),
+      var(--bg);
+    color:var(--fg);
+    font-family:"Raleway","Segoe UI",system-ui,-apple-system,sans-serif;
+    line-height:1.5;
+  }
+  main { max-width:880px; margin:0 auto; padding:64px 24px 48px; }
+  .kicker { color:var(--lila); letter-spacing:.14em; text-transform:uppercase; font-size:13px; font-weight:600; margin:0 0 10px; }
+  h1 { font-size:clamp(30px,5vw,44px); line-height:1.15; margin:0 0 14px; font-weight:700; }
+  h1 span { color:var(--acc); }
+  .lead { color:var(--mut); font-size:18px; margin:0 0 40px; max-width:620px; }
+  .grid { display:grid; gap:20px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+  a.card {
+    display:flex; flex-direction:column; gap:10px;
+    padding:24px; border-radius:18px; text-decoration:none; color:inherit;
+    background:linear-gradient(160deg, rgba(255,255,255,.05), rgba(255,255,255,.01)), var(--surf);
+    border:1px solid var(--line);
+    transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  a.card:hover, a.card:focus-visible {
+    transform:translateY(-3px); border-color:var(--acc);
+    box-shadow:0 12px 32px rgba(225,75,232,.18); outline:none;
+  }
+  .tag { align-self:flex-start; font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px; background:rgba(225,75,232,.15); color:var(--acc); }
+  .card h2 { margin:0; font-size:22px; }
+  .card p { margin:0; color:var(--mut); }
+  .go { margin-top:auto; padding-top:8px; color:var(--lila); font-weight:600; }
+  footer { margin-top:56px; color:var(--mut); font-size:14px; border-top:1px solid var(--line); padding-top:18px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">AI &amp; Beyond · Beate Roos</p>
+  <h1>Decks und <span>Werkzeuge</span></h1>
+  <p class="lead">Hier liegen die veröffentlichten Präsentationen und Hilfen. Wähle aus, was du öffnen möchtest.</p>
+
+  <div class="grid">
+    <a class="card" href="befehle/">
+      <span class="tag">Werkzeug · Community</span>
+      <h2>Claude Code Befehle</h2>
+      <p>Alle Befehle für Claude Code im Web und in der Desktop-App, mit Suche, Filtern und Favoriten.</p>
+      <span class="go">Öffnen →</span>
+    </a>
+    <a class="card" href="mutig-mit-ki/">
+      <span class="tag">Präsentation</span>
+      <h2>Mutig mit KI</h2>
+      <p>Animiertes Web-Deck. Mit Klick oder Pfeiltasten weiterblättern.</p>
+      <span class="go">Öffnen →</span>
+    </a>
+  </div>
+
+  <footer>AI &amp; Beyond Consulting &amp; Coaching</footer>
+</main>
+</body>
+</html>
